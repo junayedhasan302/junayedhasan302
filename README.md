@@ -4,7 +4,7 @@
 </p>
 
 <br/>
-<h1 align="center">Hey 👋, I'm Junayed  </h1>
+<h1 align="center">Hey, I'm Junayed  </h1>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
@@ -18,7 +18,7 @@
 
 ---
 
-## 📚 Documentation
+##📚 Documentation
 
 <p align="left">
   <a href="https://github.com/junayedhasan302/React/blob/main/README.md">
